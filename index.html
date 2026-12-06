@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumiana Hotel - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Lumiana Hotel</h1>
+            <p>Luxury & Comfort</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.php">Login</a></li>
+                <li><a href="search_rooms.php">Search Rooms</a></li>
+                <li><a href="my_bookings.php">My Bookings</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section with Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('image/HOME1.jpg');"></div>
+            <div class="slide" style="background-image: url('image/HOME2.jpg');"></div>
+            <div class="slide" style="background-image: url('image/HOME3.jpg');"></div>
+            <div class="slide" style="background-image: url('image/HOME4.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h2>Lumiana Hotel</h2>
+            <p>Experience unparalleled luxury and comfort in the heart of the city</p>
+            <a href="search_rooms.php" class="btn">Discover Rooms</a>
+        </div>
+    </section>
+    <!-- About Us Section -->
+    <section class="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="image/HOME1.jpg" alt="Lumiana Hotel">
+            </div>
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>Lumiana Hotel represents the latest architectural masterpiece with its stunning view of the city
+                 skyline. Located in a prime location in the heart of the city, the hotel features 85+ luxury rooms and 
+                 suites across various categories including standard rooms and royal suites.</p>
+                <p>All hotel rooms come with complete amenities to provide you with the best services to meet 
+                 your needs, making your stay exceptional whether for business or leisure.</p>
+                <p>Our strategic location near major tourist attractions brings our valued guests together under
+                 one roof with absolute attention to your comfort.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">85+</span>
+                        <span class="stat-label">Luxury Rooms</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Guest Service</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Star Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section class="dining">
+        <div class="dining-container">
+            <div class="dining-text">
+                <h2>Indulge in Exquisite Cuisine</h2>
+                <p>Excellent food is served throughout Lumiana Hotel with delicious dishes to suit all tastes, whether
+                 you're visiting for relaxation or business.</p>
+                <div class="dining-feature">
+                    <div class="feature-icon">☕</div>
+                    <div class="feature-text">
+                        <h4>The Lounge Café</h4>
+                        <p>Located in the lobby (with smoking and non-smoking areas), you can relax and meet colleagues
+                          and friends. The café serves all types of coffee, tea, fresh juices, light meals, and oriental 
+                          sandwiches throughout the day.</p>
+                    </div>
+                </div>
+                <div class="dining-feature">
+                    <div class="feature-icon">🍽️</div>
+                    <div class="feature-text">
+                        <h4>Main Restaurant</h4>
+                        <p>Our main restaurant is renowned for serving the finest international and local cuisines, 
+                          prepared by master chefs, with a daily open buffet featuring the most delicious dishes.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="dining-image">
+                <img src="image/Restaurant.jpg" alt="Restaurant">
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities">
+        <h3>Discover Lumiana Hotel</h3>
+        <div class="facility-grid">
+            <div class="facility-item">
+                <img src="image/OSP.jpg" alt="Infinity Pool">
+                <h3>Infinity Pool</h3>
+                <p>Stunning views while you swim</p>
+            </div>            
+            <div class="facility-item">
+                <img src="image/Saba.jpg" alt="Saba Lounge">
+                <h3>Saba Lounge</h3>
+                <p>Evening cocktails & music</p>
+            </div>
+            <div class="facility-item">
+                <img src="image/Outside.jpg" alt="Lush Gardens">
+                <h3>Lush Gardens</h3>
+                <p>Perfect for morning walks</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Lumiana Hotel</h3>
+                <p>Luxury Avenue, Downtown<br>Saudi Arabia</p>
+                <p>+966 050 456 789<br>lumianahotel@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.php">Login</a></li>
+                    <li><a href="search_rooms.php">Search Rooms</a></li>
+                    <li><a href="my_bookings.php">My Bookings</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Check-in: 2:00 PM<br>Check-out: 12:00 PM<br>24/7 Reception</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumiana Hotel. All rights reserved.</p>
+        </div>
+    </footer>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        // Hero Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slider .slide');
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+        }
+        
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+        
+        if (slides.length > 0) {
+            setInterval(nextSlide, 4000);
+        };
+    });
+</script>
+</body>
+</html>
